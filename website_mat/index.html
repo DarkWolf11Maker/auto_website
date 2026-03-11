@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MTS Carspotters | Passie op Vier Wielen</title>
+  <meta name="description" content="Wij vangen de schoonheid en kracht van auto's door onze lenzen. Ontdek onze passie voor unieke wagens in Barneveld en daarbuiten.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📸</text></svg>">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-text">MTS<span class="logo-dot">.</span></span>
+        <span class="logo-tag">Carspotters</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="over-ons.html">Over Ons</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://instagram.com/carshoot_mtm" target="_blank" class="nav-cta">Instagram</a>
+      </div>
+      <div class="nav-toggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-bg" style="background-image: url('images/auto_1.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="hero-tag">Passie op Vier Wielen</span>
+      <h1>MTS <em>Carspotters</em></h1>
+      <p>Welkom bij MTS Carspotters! Wij vangen de schoonheid en kracht van auto's door onze lenzen. Ontdek onze passie voor unieke wagens, van klassiekers tot de nieuwste supercars, vastgelegd in Barneveld en daarbuiten.</p>
+      <div class="hero-btns">
+        <a href="#galerij" class="btn btn-primary">Bekijk Galerij</a>
+        <a href="over-ons.html" class="btn btn-ghost">Ons Verhaal</a>
+      </div>
+    </div>
+    <div class="scroll-hint">Scroll</div>
+  </header>
+
+  <!-- Info Strip -->
+  <section class="info-strip">
+    <div class="container info-strip-inner">
+      <div class="info-item fade-up">
+        <div class="icon">📸</div>
+        <div>
+          <h4>Kwaliteit</h4>
+          <p>High-End Fotografie</p>
+        </div>
+      </div>
+      <div class="info-item fade-up" style="transition-delay: 0.1s;">
+        <div class="icon">🏎️</div>
+        <div>
+          <h4>Collectie</h4>
+          <p>Exclusieve Auto's</p>
+        </div>
+      </div>
+      <div class="info-item fade-up" style="transition-delay: 0.2s;">
+        <div class="icon">📍</div>
+        <div>
+          <h4>Locatie</h4>
+          <p>Barneveld & Omstreken</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="galerij" class="section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-label">Showcase</span>
+        <h2>Recente Vangsten</h2>
+        <p>Een selectie van onze favoriete autospots. Klik op een foto om deze te vergroten.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Main Feature -->
+        <div class="gallery-item fade-up">
+          <img src="images/auto_1.jpg" alt="Exclusieve Auto">
+          <div class="gallery-item-overlay">
+            <span>Uitgelichte Spot</span>
+          </div>
+        </div>
+        
+        <!-- Smaller Items -->
+        <div class="gallery-item fade-up" style="transition-delay: 0.1s;">
+          <img src="images/auto_2.jpg" alt="Auto Spot">
+          <div class="gallery-item-overlay">
+            <span>Details & Lijnen</span>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-up" style="transition-delay: 0.2s;">
+          <img src="images/auto_3.jpg" alt="Klassieker of Supercar">
+          <div class="gallery-item-overlay">
+            <span>Passie op Vier Wielen</span>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-up" style="transition-delay: 0.1s;">
+          <img src="images/auto_4.jpg" alt="Mooie Auto">
+          <div class="gallery-item-overlay">
+            <span>Krachtige Styling</span>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-up" style="transition-delay: 0.2s;">
+          <img src="images/auto_1.jpg" alt="Auto Details">
+          <div class="gallery-item-overlay">
+            <span>Supercar Show</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="fade-up" style="margin-top: 48px; text-align: center;">
+        <a href="https://instagram.com/carshoot_mtm" target="_blank" class="btn btn-ghost">Meer zien op Instagram →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <button class="lightbox-close">×</button>
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-text">MTS<span class="logo-dot">.</span></span>
+          <p>Passie op Vier Wielen. Wij brengen hoogwaardige autografie vanuit Barneveld naar jouw scherm.</p>
+        </div>
+        <div class="footer-nav">
+          <h4>Navigatie</h4>
+          <a href="index.html">Home</a>
+          <a href="over-ons.html">Over Ons</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-social">
+          <a href="https://instagram.com/carshoot_mtm" target="_blank" title="Instagram">📸</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 MTS Carspotters. Alle rechten voorbehouden.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
